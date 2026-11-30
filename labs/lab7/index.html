@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №7 — Новорічна листівка (BEM + SCSS)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page">
+
+    <div class="snowfall" aria-hidden="true">
+        <span class="snowfall__flake snowfall__flake--sm"></span>
+        <span class="snowfall__flake snowfall__flake--md"></span>
+        <span class="snowfall__flake snowfall__flake--lg"></span>
+        <span class="snowfall__flake snowfall__flake--sm"></span>
+        <span class="snowfall__flake snowfall__flake--md"></span>
+        <span class="snowfall__flake snowfall__flake--lg"></span>
+        <span class="snowfall__flake snowfall__flake--sm"></span>
+        <span class="snowfall__flake snowfall__flake--md"></span>
+        <span class="snowfall__flake snowfall__flake--lg"></span>
+        <span class="snowfall__flake snowfall__flake--sm"></span>
+    </div>
+
+    <header class="header">
+        <div class="header__container">
+            <a href="../../index.html" class="header__logo">Особистий веб-сайт Шнайдера Даниїла</a>
+            <a href="../labs.html" class="header__back-link">← До лабораторних занять</a>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="postcard">
+            <div class="postcard__badge">З Новим 2027 Роком!</div>
+
+            <div class="postcard__illustration">
+                <div class="tree">
+                    <div class="tree__star">★</div>
+                    <div class="tree__tier tree__tier--top"></div>
+                    <div class="tree__tier tree__tier--middle"></div>
+                    <div class="tree__tier tree__tier--bottom"></div>
+                    <div class="tree__trunk"></div>
+
+                    <span class="tree__ornament tree__ornament--red"></span>
+                    <span class="tree__ornament tree__ornament--gold"></span>
+                    <span class="tree__ornament tree__ornament--blue"></span>
+                    <span class="tree__ornament tree__ornament--gold-low"></span>
+                    <span class="tree__ornament tree__ornament--red-low"></span>
+                </div>
+
+                <div class="gifts">
+                    <div class="gift gift--blue">
+                        <div class="gift__ribbon-v"></div>
+                        <div class="gift__ribbon-h"></div>
+                    </div>
+                    <div class="gift gift--red">
+                        <div class="gift__ribbon-v"></div>
+                        <div class="gift__ribbon-h"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="postcard__content">
+                <h1 class="postcard__title">Нехай Новий рік принесе найголовніше — закінчення війни та мирного неба!</h1>
+                <p class="postcard__text">
+                    Головне бажання на кожній ялинці сьогодні одне на всіх — щоб над Україною нарешті запанувало 
+                    тихе й мирне небо, усі захисники повернулися додому живими, а війна залишилася в минулому.
+                </p>
+
+                <div class="wishes">
+                    <article class="wishes__item wishes__item--accent">
+                        <h2 class="wishes__heading">Скорішої Перемоги</h2>
+                        <p class="wishes__desc">Нехай 2027 рік стане роком повного завершення війни та відновлення мирного життя.</p>
+                    </article>
+
+                    <article class="wishes__item">
+                        <h2 class="wishes__heading">Безпеки та спокою</h2>
+                        <p class="wishes__desc">Тихих ночей без тривог, безпеки для кожної родини та затишку в кожній домівці.</p>
+                    </article>
+
+                    <article class="wishes__item">
+                        <h2 class="wishes__heading">Повернення близьких</h2>
+                        <p class="wishes__desc">Нехай усі, хто боронить країну, якнайшвидше обіймуть своїх рідних за святковим столом.</p>
+                    </article>
+                </div>
+
+                <div class="postcard__footer">
+                    <span class="postcard__signature">З вірою в мир та Перемогу, Шнайдер Даниїл</span>
+                    <a href="#top" class="postcard__btn">З Новим роком! ❄</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__copyright">&copy; 2026 Шнайдер Даниїл. Лабораторна робота №7 (BEM + SCSS).</p>
+    </footer>
+
+</body>
+</html>

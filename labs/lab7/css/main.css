@@ -1,0 +1,422 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.page {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: radial-gradient(circle at top, #0f1c34 0%, #070d19 75%);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.snowfall {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.snowfall__flake {
+    position: absolute;
+    top: -20px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    opacity: 0.75;
+    animation: snow-fall linear infinite;
+}
+
+.snowfall__flake--sm {
+    width: 4px;
+    height: 4px;
+    animation-duration: 9s;
+}
+
+.snowfall__flake--md {
+    width: 7px;
+    height: 7px;
+    opacity: 0.55;
+    animation-duration: 13s;
+}
+
+.snowfall__flake--lg {
+    width: 10px;
+    height: 10px;
+    opacity: 0.35;
+    animation-duration: 16s;
+}
+
+.snowfall__flake:nth-child(1) { left: 8%; animation-delay: 0s; }
+.snowfall__flake:nth-child(2) { left: 18%; animation-delay: -3s; }
+.snowfall__flake:nth-child(3) { left: 28%; animation-delay: -6s; }
+.snowfall__flake:nth-child(4) { left: 39%; animation-delay: -2s; }
+.snowfall__flake:nth-child(5) { left: 49%; animation-delay: -8s; }
+.snowfall__flake:nth-child(6) { left: 58%; animation-delay: -4s; }
+.snowfall__flake:nth-child(7) { left: 68%; animation-delay: -10s; }
+.snowfall__flake:nth-child(8) { left: 78%; animation-delay: -1s; }
+.snowfall__flake:nth-child(9) { left: 87%; animation-delay: -5s; }
+.snowfall__flake:nth-child(10) { left: 95%; animation-delay: -7s; }
+
+@keyframes snow-fall {
+    0% {
+        transform: translateY(-20px) translateX(0);
+    }
+    50% {
+        transform: translateY(50vh) translateX(18px);
+    }
+    100% {
+        transform: translateY(105vh) translateX(-12px);
+    }
+}
+
+.header {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(7, 13, 25, 0.85);
+    border-bottom: 1px solid #243554;
+    padding: 16px 0;
+}
+
+.header__container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.header__logo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2196f3;
+    text-decoration: none;
+}
+
+.header__back-link {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 14px;
+    background-color: #111b2e;
+    border: 1px solid #243554;
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+.header__back-link:hover {
+    color: #ffffff;
+    border-color: #2196f3;
+}
+
+.main {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 24px;
+    display: flex;
+    align-items: center;
+}
+
+.postcard {
+    width: 100%;
+    background-color: #111b2e;
+    border: 1px solid #243554;
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+.postcard__badge {
+    display: inline-block;
+    background-color: rgba(251, 191, 36, 0.15);
+    color: #fbbf24;
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 30px;
+    margin-bottom: 24px;
+}
+
+.postcard__illustration {
+    background: linear-gradient(180deg, #0b162c 0%, #152647 100%);
+    border: 1px solid #243554;
+    border-radius: 12px;
+    height: 250px;
+    margin-bottom: 28px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 22px;
+    overflow: hidden;
+}
+
+.postcard__title {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.postcard__text {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #94a3b8;
+    margin-bottom: 28px;
+}
+
+.postcard__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 22px;
+    border-top: 1px solid #243554;
+}
+
+.postcard__signature {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fbbf24;
+}
+
+.postcard__btn {
+    display: inline-block;
+    background-color: #2196f3;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+.postcard__btn:hover {
+    background-color: #42a5f5;
+    transform: translateY(-2px);
+}
+
+.tree {
+    position: relative;
+    width: 160px;
+    height: 195px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tree__star {
+    color: #fbbf24;
+    font-size: 28px;
+    line-height: 1;
+    margin-bottom: -6px;
+    z-index: 4;
+    text-shadow: 0 0 14px rgba(251, 191, 36, 0.9);
+    animation: star-pulse 2s ease-in-out infinite alternate;
+}
+
+.tree__tier {
+    width: 0;
+    height: 0;
+    border-style: solid;
+}
+
+.tree__tier--top {
+    border-width: 0 42px 52px 42px;
+    border-color: transparent transparent #22c55e transparent;
+    z-index: 3;
+}
+
+.tree__tier--middle {
+    border-width: 0 58px 66px 58px;
+    border-color: transparent transparent #16a34a transparent;
+    margin-top: -22px;
+    z-index: 2;
+}
+
+.tree__tier--bottom {
+    border-width: 0 74px 78px 74px;
+    border-color: transparent transparent #15803d transparent;
+    margin-top: -26px;
+    z-index: 1;
+}
+
+.tree__trunk {
+    width: 24px;
+    height: 24px;
+    background-color: #78350f;
+    border-radius: 0 0 4px 4px;
+}
+
+.tree__ornament {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    z-index: 5;
+    animation: ornament-glow 1.8s ease-in-out infinite alternate;
+}
+
+.tree__ornament--red {
+    background-color: #ef4444;
+    top: 56px;
+    left: 64px;
+}
+
+.tree__ornament--gold {
+    background-color: #fbbf24;
+    top: 86px;
+    right: 54px;
+    animation-delay: 0.4s;
+}
+
+.tree__ornament--blue {
+    background-color: #2196f3;
+    top: 102px;
+    left: 52px;
+    animation-delay: 0.8s;
+}
+
+.tree__ornament--gold-low {
+    background-color: #fbbf24;
+    top: 136px;
+    left: 44px;
+    animation-delay: 0.2s;
+}
+
+.tree__ornament--red-low {
+    background-color: #ef4444;
+    top: 140px;
+    right: 42px;
+    animation-delay: 0.6s;
+}
+
+@keyframes star-pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.18); }
+}
+
+@keyframes ornament-glow {
+    from { box-shadow: 0 0 4px currentColor; opacity: 0.85; }
+    to { box-shadow: 0 0 12px #ffffff; opacity: 1; }
+}
+
+.gifts {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin-left: 16px;
+}
+
+.gift {
+    position: relative;
+    border-radius: 4px;
+}
+
+.gift--blue {
+    width: 42px;
+    height: 36px;
+    background-color: #2196f3;
+}
+
+.gift--red {
+    width: 34px;
+    height: 28px;
+    background-color: #ef4444;
+}
+
+.gift__ribbon-v {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 6px;
+    transform: translateX(-50%);
+    background-color: #fbbf24;
+}
+
+.gift__ribbon-h {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 6px;
+    transform: translateY(-50%);
+    background-color: #fbbf24;
+}
+
+.wishes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.wishes__item {
+    background-color: #17243d;
+    border: 1px solid #243554;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.wishes__item--accent {
+    border-color: rgba(33, 150, 243, 0.5);
+}
+
+.wishes__heading {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.wishes__desc {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #94a3b8;
+}
+
+.footer {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #243554;
+}
+
+.footer__copyright {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    .postcard {
+        padding: 24px;
+    }
+
+    .postcard__title {
+        font-size: 22px;
+    }
+
+    .wishes {
+        grid-template-columns: 1fr;
+    }
+}
